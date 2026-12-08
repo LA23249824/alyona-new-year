@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Поздравление для Алёны</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: url(images/fon.jpg) center/cover;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      text-align: center;
+      color: #2e8b57;
+      z-index: 10;
+    }
+
+    h1.name-title {
+      font-size: 48px;
+      margin-bottom: 20px;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+      font-weight: bold;
+      animation: textAppear 1.5s both;
+      animation-delay: 0.3s;
+    }
+
+  
+    .greeting-text {
+      font-size: 24px;
+      margin-top: 25px;
+      font-weight: bold;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+      animation: textAppear 1.5s both;
+      animation-delay: 0.9s;
+    }
+
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 class="name-title">Алёне</h1>
+
+   
+    <div class="btn-wrap">
+      <a href="congratulation.html" class="btn-spin">сюда нажми коза</a>
+    </div>
+
+    <p class="greeting-text">С новым годом тебя, обезьянка!</p>
+    <p class="greeting-text">Стоп, ведь год козы-значит ты коза!</p>
+  </div>
+  
+</body>
+</html>
