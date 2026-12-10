@@ -15,8 +15,14 @@ h3 {
 
 .wrapper {
     background: url(images/fon.jpg) center/cover ;
-    height: 100%;
-    font-family: "Lobster", sans-serif;
+    height: 100vh;
+    font-family: "Lobster", sans-serif
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+    }
 
     display: flex;
     justify-content: center;
