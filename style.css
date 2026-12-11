@@ -13,6 +13,15 @@ h3 {
     margin: 0px;
 }
 
+ body {
+      margin: 0;
+      padding: 0;
+      background: url(images/fon.jpg) center/cover;
+      height: 100vh;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+    }
+
 .wrapper {
     background: url(images/fon.jpg) center/cover ;
     height: 100vh;
@@ -22,19 +31,19 @@ h3 {
       align-items: center;
       overflow: hidden;
       font-family: Arial, sans-serif;
-    }
+    
 
     display: flex;
     justify-content: center;
     align-items: center;
+}
 
-
-    .congratulation {
+    .congratulation }
         max-width: 500px;
         padding: 20px;
         text-align: center;
     }
-}
+
 
 .title,
 .text {
