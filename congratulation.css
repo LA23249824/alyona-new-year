@@ -8,6 +8,12 @@
  color: #005512;
 }
 
+ body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+
 @keyframes buttonAppear {
     0% {
         opacity: 0;
@@ -19,3 +25,7 @@
         transform: translateY(0);
     }
 }
+
+.title,
+.text {
+    color: #005512;
