@@ -12,6 +12,10 @@
     display: flex;
     justify-content: center;
     align-items: center;
+   margin: 0;
+      padding: 0;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
  }
 
 @keyframes buttonAppear {
