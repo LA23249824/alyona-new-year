@@ -8,16 +8,6 @@
  color: #005512;
 }
 
- body {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-   margin: 0;
-      padding: 0;
-   min-height: 100vh;
-      overflow: hidden;
-      font-family: Arial, sans-serif;
- }
 
 @keyframes buttonAppear {
     0% {
