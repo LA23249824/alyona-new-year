@@ -1,0 +1,79 @@
+html, body { margin: 0; padding: 0; }
+
+body {
+  background: radial-gradient(circle at 50% 20%, #0b3d2e, #04241a 70%);
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.page { text-align: center; padding: 10px 0 20px; }
+
+.star {
+  font-size: 48px;
+  color: #ffd54f;
+  text-shadow: 0 0 14px #ffd54f;
+  line-height: 1.2;
+  animation: twinkle 1.5s ease-in-out infinite alternate;
+}
+@keyframes twinkle {
+  from { opacity: 1; transform: scale(1); }
+  to   { opacity: 0.6; transform: scale(1.15); }
+}
+
+.tree { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.row  {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  width: min(96vw, 1800px);
+}
+
+.ball {
+  flex: 1 1 0;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  max-width: min(16vw, 230px);
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 0 3px #ffd54f, 0 0 12px rgba(255,213,79,.6);
+  transition: transform 0.3s ease;
+  will-change: transform;
+}
+.ball:hover {
+  transform: scale(1.25);
+  position: relative;
+  z-index: 5;
+}
+
+.trunk {
+  width: 64px; height: 44px;
+  background: #6d4c2f; border-radius: 4px;
+  margin: 4px auto 0;
+}
+
+.caption {
+  color: #ffd54f; font-size: 26px; font-weight: bold;
+  margin: 12px 0 0;
+  text-shadow: 0 2px 6px rgba(0,0,0,.6);
+}
+
+.snow { position: fixed; inset: 0; pointer-events: none; z-index: 5; }
+.snow span {
+  position: absolute; top: -10px;
+  width: 6px; height: 6px;
+  background: white; border-radius: 50%;
+  animation: fall linear infinite;
+}
+@keyframes fall { to { transform: translateY(110vh); } }
+.snow span:nth-child(1)  { left: 4%;  animation-duration: 7s;  animation-delay: 0s; }
+.snow span:nth-child(2)  { left: 12%; animation-duration: 9s;  animation-delay: 2s; }
+.snow span:nth-child(3)  { left: 20%; animation-duration: 6s;  animation-delay: 1s; }
+.snow span:nth-child(4)  { left: 28%; animation-duration: 10s; animation-delay: 3s; }
+.snow span:nth-child(5)  { left: 36%; animation-duration: 8s;  animation-delay: 4s; }
+.snow span:nth-child(6)  { left: 44%; animation-duration: 7s;  animation-delay: 2.5s; }
+.snow span:nth-child(7)  { left: 52%; animation-duration: 9s;  animation-delay: .5s; }
+.snow span:nth-child(8)  { left: 60%; animation-duration: 6s;  animation-delay: 3.5s; }
+.snow span:nth-child(9)  { left: 68%; animation-duration: 10s; animation-delay: 1.5s; }
+.snow span:nth-child(10) { left: 76%; animation-duration: 8s;  animation-delay: 5s; }
+.snow span:nth-child(11) { left: 84%; animation-duration: 7s;  animation-delay: 2s; }
+.snow span:nth-child(12) { left: 92%; animation-duration: 9s;  animation-delay: 4.5s; }
